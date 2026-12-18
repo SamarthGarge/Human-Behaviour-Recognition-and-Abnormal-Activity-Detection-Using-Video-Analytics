@@ -1,0 +1,6 @@
+observable_label,activity_type,min_duration_sec,hmdb51_raw_label,kth_raw_label,observable_cues,exclusion_rule
+walking,normal,1.5,walk,walking,Upright bipedal stride with continuous ground support and steady forward/lateral travel.,Exclude sprinting with flight phase (running) and sudden floor collapse (falling).
+running,normal,1.0,run,running,"Rapid bipedal locomotion with observable flight phase, high cadence, and forward torso lean.",Exclude moderate-speed walking without flight phase (walking).
+sitting,normal,2.0,sit,,"Controlled lowering of hips onto a chair, bench, or ground surface with knee/hip flexion.",Exclude uncontrolled collapse ending prone/slumped on the floor (falling).
+standing,normal,2.0,stand,,Rising to or maintaining an upright stationary posture on feet with minimal travel.,Exclude continuous locomotion (walking/running) and collapsed postures (falling).
+falling,abnormal,0.8,fall_floor,,Sudden uncontrolled vertical centroid drop and >45 deg torso tilt ending on the floor.,Exclude controlled voluntary sitting or slow kneeling.
