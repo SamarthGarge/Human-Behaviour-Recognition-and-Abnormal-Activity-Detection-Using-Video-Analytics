@@ -3,4 +3,5 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
-data/raw/
+docs/week01_verification_summary.md
+docs/week02_verification_summary.md

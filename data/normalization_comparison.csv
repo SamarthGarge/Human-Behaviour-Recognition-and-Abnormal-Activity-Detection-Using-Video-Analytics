@@ -1,0 +1,5 @@
+method,hmdb51_mean,hmdb51_std,kth_mean,kth_std,dataset_mean_gap,overall_edge_strength,dark_edge_strength
+raw_0_1,0.1929,0.185,0.5638,0.0927,0.3709,0.1799,0.1666
+imagenet_zscore,-1.1327,0.8196,0.5089,0.4347,1.6416,0.7961,0.7374
+per_clip_zscore,0.0,1.0,0.0,1.0,0.0,1.3619,1.2101
+clahe_luma_0_1,0.275,0.2417,0.584,0.1074,0.309,0.3127,0.2879
